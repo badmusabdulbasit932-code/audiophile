@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+    <title>Audiophile</title>
+</head>
+
+<body>
+
+<header class="header">
+    <div class="container nav">
+
+        <div class="hamburger">
+            <img src="images/headphone_files/icon-hamburger.svg" alt="Menu">
+        </div>
+
+        <div class="logo">
+            <img src="images/headphone_files/logo.svg" alt="Audiophile Logo">
+        </div>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="headphones.html">Headphones</a>
+            <a href="speakers.html">Speakers</a>
+            <a href="earphones.html">Earphones</a>
+        </nav>
+
+        <div class="cart-icon" id="cart-btn">
+            <img src="images/headphone_files/cart.svg" alt="Cart">
+            <span id="cart-badge">0</span>
+        </div>
+    </div>
+</header>
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobile-menu">
+
+    <section class="mobile-section">
+
+        <div>
+            <img src="images/headphone_files/headphone.png" alt="">
+            <h1>Headphones</h1>
+
+            <a href="headphones.html">
+                SHOP
+                <img src="images/headphone_files/arrow.png" alt="">
+            </a>
+        </div>
+
+        <div>
+            <img src="images/headphone_files/cta-large.webp" alt="">
+            <h1>Speakers</h1>
+
+            <a href="speakers.html">
+                SHOP
+                <img src="images/headphone_files/arrow.png" alt="">
+            </a>
+        </div>
+
+        <div>
+            <img src="images/headphone_files/earphone.png" alt="">
+            <h1>Earphones</h1>
+
+            <a href="earphones.html">
+                SHOP
+                <img src="images/headphone_files/arrow.png" alt="">
+            </a>
+        </div>
+
+    </section>
+
+</div>
+
+
+
+
+<main>
+
+    <div class="success-modal hidden" id="success-modal">
+        <div class="success-box">
+
+            <img src="images/headphone_files/check-icon.svg" class="success-icon">
+
+            <h2>THANK YOU<br>FOR YOUR ORDER</h2>
+            <p>You will receive an email confirmation shortly.</p>
+
+            <div class="success-flex">
+                <div class="success-summary" id="success-items">
+                    <div class="summary-flex">
+                        <img src="images/headphone_files/speaker.png" alt="">
+                        <nav>
+                            <h4>Zx9</h4>
+                            <p>$ 4500</p>
+                        </nav>
+                    </div>
+                    <span>x1</span>
+                </div>
+                <div class="success-total">
+                    <p>GRAND TOTAL</p>
+                    <span id="success-grand">$0</span>
+                </div>
+            </div>
+            <p class="other-items" id="toggle-items"></p>
+            <button id="back-home">BACK TO HOME</button>
+
+        </div>
+    </div>
+
+<div class="checkout-container">
+
+  <a class="back">Go Back</a>
+
+  <div class="checkout-grid">
+
+    <!-- LEFT FORM -->
+    <div class="checkout-form">
+
+      <h1>CHECKOUT</h1>
+
+      <!-- BILLING -->
+      <h4 class="section-title">BILLING DETAILS</h4>
+
+      <div class="form-row">
+        <div>
+          <label>Name</label>
+          <input type="text" placeholder="Alexei Ward" id="name">
+        </div>
+
+        <div>
+          <label>Email Address</label>
+          <input type="email" placeholder="alexei@mail.com" id="email">
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div>
+          <label>Phone Number</label>
+          <input type="text" placeholder="+1 202-555-0136" id="phone">
+        </div>
+      </div>
+
+      <!-- SHIPPING -->
+      <h4 class="section-title">SHIPPING INFO</h4>
+
+      <div>
+        <label>Address</label>
+        <input type="text" placeholder="1137 Williams Avenue" id="address">
+      </div>
+
+      <div class="form-row">
+        <div>
+          <label>ZIP Code</label>
+          <input type="text" placeholder="10001" id="zip">
+        </div>
+
+        <div>
+          <label>City</label>
+          <input type="text" placeholder="New York" id="city">
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div>
+          <label>Country</label>
+          <input type="text" placeholder="United States" id="country">
+        </div>
+      </div>
+
+      <!-- PAYMENT -->
+      <h4 class="section-title">PAYMENT DETAILS</h4>
+
+      <div class="payment-grid">
+
+        <p class="payment-label">Payment Method</p>
+
+        <div class="payment-options">
+
+          <label class="radio-box active">
+            <input type="radio" name="payment" value="emoney" checked id="pay-emoney">
+            <span class="custom-radio"></span>
+            e-Money
+          </label>
+
+          <label class="radio-box">
+            <input type="radio" name="payment" value="cash" id="pay-cash">
+            <span class="custom-radio"></span>
+            Cash on Delivery
+          </label>
+
+        </div>
+      </div>
+
+      <div class="form-row emoney-fields" id="emoney-fields">
+        <div>
+          <label>e-Money Number</label>
+          <input type="text" placeholder="238521993" id="emoney-number">
+        </div>
+
+        <div>
+          <label>e-Money PIN</label>
+          <input type="text" placeholder="6891" id="emoney-pin">
+        </div>
+      </div>
+
+      <div class="cash-info hidden" id="cash-info">
+        <img src="images/headphone_files/radio-image.svg" alt="cash icon">
+        <p>
+          The ‘Cash on Delivery’ option enables you to pay in cash when our delivery courier arrives at your residence. 
+          Just make sure your address is correct so that your order will not be cancelled.
+        </p>
+      </div>
+
+    </div>
+
+    <!-- RIGHT SUMMARY -->
+    <div class="summary">
+
+      <h3>SUMMARY</h3>
+
+      <!-- 🔥 only added id -->
+      <div id="summary-items">
+
+        <div class="summary-item">
+          <img src="images/headphone_files/head1.png" alt="">
+          <div>
+            <h4>XX99 MK II</h4>
+            <p>$ 2,999</p>
+          </div>
+          <span>x1</span>
+        </div>
+
+        <div class="summary-item">
+          <img src="images/headphone_files/product-xx59-headphones.webp" alt="">
+          <div>
+            <h4>XX59</h4>
+            <p>$ 899</p>
+          </div>
+          <span>x2</span>
+        </div>
+
+        <div class="summary-item">
+          <img src="images/headphone_files/earphone.png" alt="">
+          <div>
+            <h4>YX1</h4>
+            <p>$ 599</p>
+          </div>
+          <span>x1</span>
+        </div>
+
+      </div>
+
+      <div class="totals">
+        <div>
+          <p>Total</p>
+          <span id="sum-total">$ 5,396</span>
+        </div>
+
+        <div>
+          <p>Shipping</p>
+          <span>$ 50</span>
+        </div>
+
+        <div>
+          <p>VAT (Included)</p>
+          <span id="sum-vat">$ 1,079</span>
+        </div>
+
+        <div class="grand">
+          <p>Grand Total</p>
+          <span id="sum-grand">$ 5,446</span>
+        </div>
+      </div>
+
+      <button class="pay-btn" id="pay-btn">CONTINUE & PAY</button>
+
+    </div>
+
+  </div>
+</div>
+
+<footer>
+
+            <div class="logo">
+                <img src="images/headphone_files/logo.svg" alt="Audiophile Logo">
+                <p>
+                    Audiophile is an all-in-one stop to fulfill your audio needs. We're a small team of music lovers and sound specialists who are devoted to helping you get the most out of personal audio. Come and visit our demo facility – we’re open 7 days a week.
+                </p>
+                <label for="">Copyright 2021. All Rights Reserved</label>
+
+            </div>
+
+           <div>
+                <!-- Navigation Links -->
+                <nav class="nav-links">
+                    <a href="index.html">Home</a>
+                    <a href="headphones.html">Headphones</a>
+                    <a href="speakers.html">Speakers</a>
+                    <a href="earphones.html">Earphones</a>
+                </nav>
+                <nav>
+                    <img src="images/headphone_files/icon-facebook.svg" alt="">
+                    <img src="images/headphone_files/icon-twitter.svg" alt="">
+                    <img src="images/headphone_files/icon-instagram.svg" alt="">
+                </nav>
+           </div>
+
+        </footer>
+
+
+</main>
+
+</body>
+<script src="app.js"></script>
+</html>

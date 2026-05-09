@@ -1,0 +1,455 @@
+The designs were created to the following widths:
+
+
+Mobile: 375px
+
+
+Tablet: 768px
+
+
+Desktop: 1440px
+
+
+
+💡 These are design reference sizes. Ensure content is responsive by testing screen sizes from 320px up to large screens (1600px+).
+
+
+Colors
+Primary
+
+
+Orange 500: hsl(22, 65%, 57%)
+
+
+Orange 300 (Hover): hsl(21, 94%, 75%)
+
+
+
+Neutral
+
+
+Black: hsl(0, 0%, 0%)
+
+
+Dark Gray: hsl(0, 0%, 6%)
+
+
+Gray: hsl(0, 0%, 50%)
+
+
+Light Gray: hsl(0, 0%, 95%)
+
+
+Very Light Gray: hsl(0, 0%, 98%)
+
+
+White: hsl(0, 0%, 100%)
+
+
+
+Typography
+Body Copy
+
+
+Font size: 15px
+
+
+
+Font
+
+
+Family: Manrope
+
+
+Link:
+https://fonts.google.com/specimen/Manrope
+
+
+Weights:
+
+
+400 — Regular
+
+
+500 — Medium
+
+
+700 — Bold
+
+
+
+
+
+Headings
+H1
+
+
+Font size: 56px
+
+
+Line height: 58px
+
+
+Letter spacing: 2px
+
+
+Font weight: 700
+
+
+Text transform: Uppercase
+
+
+
+H2
+
+
+Font size: 40px
+
+
+Line height: 44px
+
+
+Letter spacing: 1.5px
+
+
+Font weight: 700
+
+
+Text transform: Uppercase
+
+
+
+H3
+
+
+Font size: 32px
+
+
+Line height: 36px
+
+
+Letter spacing: 1.15px
+
+
+Font weight: 700
+
+
+Text transform: Uppercase
+
+
+
+H4
+
+
+Font size: 28px
+
+
+Line height: 38px
+
+
+Letter spacing: 2px
+
+
+Font weight: 700
+
+
+
+H5
+
+
+Font size: 24px
+
+
+Line height: 33px
+
+
+Letter spacing: 1.7px
+
+
+Font weight: 700
+
+
+
+H6
+
+
+Font size: 18px
+
+
+Line height: 24px
+
+
+Letter spacing: 1.3px
+
+
+Font weight: 700
+
+
+
+Buttons
+Primary Button
+Used for:
+
+
+See Product
+
+
+Add to Cart
+
+
+Styles:
+
+
+Background: Orange 500
+
+
+Text color: White
+
+
+Hover: Orange 300
+
+
+Text transform: Uppercase
+
+
+Letter spacing: 1px
+
+
+
+Secondary Button (Black)
+Used for:
+
+
+Dark section buttons
+
+
+Styles:
+
+
+Background: Black
+
+
+Text color: White
+
+
+Hover: Dark Gray
+
+
+
+Outline Button
+Used for:
+
+
+Secondary actions
+
+
+Styles:
+
+
+Border: 1px solid Black
+
+
+Background: Transparent
+
+
+Hover:
+
+
+Background: Black
+
+
+Text: White
+
+
+
+
+
+Spacing
+Use consistent spacing values:
+
+
+8px
+
+
+16px
+
+
+24px
+
+
+32px
+
+
+40px
+
+
+48px
+
+
+64px
+
+
+80px
+
+
+120px
+
+
+160px
+
+
+
+Borders
+
+
+Border radius: 8px
+
+
+Used on:
+
+
+Buttons
+
+
+Cards
+
+
+Images
+
+
+Inputs
+
+
+
+Shadows
+Use subtle shadows only.
+box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+
+Grid & Containers
+Container Width
+
+
+Max width: 1110px
+
+
+Padding: 0 20px
+
+
+Margin: auto
+
+
+
+Grid Layout
+Use:
+
+
+Flexbox — small components
+
+
+CSS Grid — page sections
+
+
+
+Images
+Images should:
+
+
+Maintain aspect ratio
+
+
+Use object-fit: cover
+
+
+Be responsive
+
+
+Use optimized formats (webp recommended)
+
+
+
+Icons
+Icons used:
+
+
+Cart icon
+
+
+Hamburger menu
+
+
+Arrow icons
+
+
+Social media icons
+
+
+Format:
+
+
+SVG recommended
+
+
+
+Forms
+Inputs should have:
+
+
+Border radius: 8px
+
+
+Padding: 16px
+
+
+Focus state border color: Orange 500
+
+
+Error state color: Red
+
+
+
+Accessibility
+Ensure:
+
+
+Text contrast meets WCAG standards
+
+
+Buttons have hover + focus states
+
+
+Images include alt text
+
+
+Forms include labels
+
+
+
+Recommended CSS Setup
+Add this at the top of your CSS:
+:root {  --orange: hsl(22, 65%, 57%);  --orange-light: hsl(21, 94%, 75%);  --black: hsl(0, 0%, 0%);  --dark: hsl(0, 0%, 6%);  --gray: hsl(0, 0%, 50%);  --light-gray: hsl(0, 0%, 95%);  --bg: hsl(0, 0%, 98%);  --white: hsl(0, 0%, 100%);}
+
+If You're Using This for Frontend Mentor
+This is actually a perfect README style guide, so you can paste it into:
+README.md
+inside your project folder.
+
+Next Useful Thing I Can Generate
+I can also create:
+
+
+design tokens (CSS variables file)
+
+
+starter global CSS
+
+
+responsive container system
+
+
+base typography CSS
+
+
+Best next step:
+Say:
+"generate global css starter"
+That will save you a lot of setup time.
